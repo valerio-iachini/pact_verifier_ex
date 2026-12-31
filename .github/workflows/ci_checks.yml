@@ -35,9 +35,9 @@ jobs:
           elixir-version: 1.16
           otp-version: 26
       - name: Install pact-plugin-cli
-        run: |
-          curl -fsSL https://raw.githubusercontent.com/pact-foundation/pact-plugins/main/scripts/install-plugin-cli.sh | bash
-          echo "$HOME/.pact/bin" >> $GITHUB_PATH
+        uses: taiki-e/install-action@v2
+        with:
+          tool: pact-plugin-cli
       - name: Install Pact CSV plugin
         run: |
           pact-plugin-cli install csv
