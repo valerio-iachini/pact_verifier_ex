@@ -10,7 +10,7 @@ Add to your `mix.exs` dependencies:
 ```elixir
 def deps do
   [
-    {:pact_verifier_ex, "~> 0.1.0", only: [:test]}
+    {:pact_verifier_ex, "~> 0.1.7", only: [:test]}
   ]
 end
 ```
